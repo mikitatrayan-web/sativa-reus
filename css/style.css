@@ -161,9 +161,19 @@ h3 {
   height: 48px;
   width: auto;
   object-fit: contain;
-  /* invert to white over dark hero */
-  filter: brightness(0) invert(1);
-  transition: filter 0.35s;
+  transition: opacity 0.35s;
+}
+/* Logo has white bg — show it in a frosted pill so it's readable on dark hero */
+.nav-logo-img {
+  background: rgba(255,255,255,0.92);
+  border-radius: 8px;
+  padding: 4px 10px;
+  height: 52px;
+  backdrop-filter: blur(4px);
+}
+#navbar.scrolled .nav-logo-img {
+  background: transparent;
+  padding: 0;
 }
 .nav-links {
   display: flex;
@@ -681,10 +691,15 @@ h3 {
   gap: 2rem;
 }
 .footer-logo img {
-  height: 52px;
+  height: 60px;
   width: auto;
   object-fit: contain;
-  filter: brightness(0) invert(1) opacity(0.9);
+}
+/* Footer logo also has white bg — give it a subtle dark backing */
+.footer-logo-img {
+  background: rgba(255,255,255,0.12);
+  border-radius: 10px;
+  padding: 6px 14px;
 }
 .footer-nav {
   display: flex;
@@ -763,6 +778,61 @@ h3 {
 .features-grid .feature-card:nth-child(3) { transition-delay: 0.2s; }
 .reviews-grid  .review-card:nth-child(2)  { transition-delay: 0.1s; }
 .reviews-grid  .review-card:nth-child(3)  { transition-delay: 0.2s; }
+
+/* ═══════════════════════════════════════
+   OSOCIOS BANNER
+═══════════════════════════════════════ */
+.osocios-section {
+  background: #0a0a14;
+  padding: 0;
+  overflow: hidden;
+}
+.osocios-link {
+  display: block;
+  position: relative;
+  cursor: pointer;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.osocios-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s ease, filter 0.3s ease;
+}
+.osocios-link:hover .osocios-img {
+  transform: scale(1.015);
+  filter: brightness(1.08);
+}
+.osocios-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 2.5rem 3rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: linear-gradient(to top-left, rgba(100,50,200,0.25), transparent);
+}
+.osocios-link:hover .osocios-overlay { opacity: 1; }
+.osocios-cta {
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #fff;
+  background: linear-gradient(135deg, #7c3aed, #16a34a);
+  padding: 0.75rem 2rem;
+  border-radius: 100px;
+  text-shadow: none;
+  box-shadow: 0 4px 20px rgba(124,58,237,0.5);
+}
+
+@media (max-width: 640px) {
+  .osocios-overlay { padding: 1.2rem; }
+  .osocios-cta { font-size: 0.85rem; padding: 0.6rem 1.2rem; }
+}
 
 /* ═══════════════════════════════════════
    SCROLLBAR
