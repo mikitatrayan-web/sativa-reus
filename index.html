@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sativa Cannabis Club — Exclusive members-only cannabis social club in Reus, Tarragona. Sophisticated atmosphere. Free membership for residents & NIE holders.">
-  <meta property="og:title" content="Sativa Cannabis Club | Reus, Tarragona">
+  <meta name="description" content="Sativa Club Privat — Reus, Tarragona. Club privat exclusiu per a residents locals i persones amb necessitats mèdiques. Billar, PlayStation, jocs de taula i molt més.">
+  <meta property="og:title" content="Sativa Club Privat | Reus, Tarragona">
   <meta property="og:image" content="assets/images/hero-bg.jpg">
-  <title>Sativa Cannabis Club | Reus, Tarragona</title>
+  <title>Sativa Club Privat | Reus, Tarragona</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -18,14 +18,17 @@
   <header id="navbar">
     <div class="nav-wrap">
       <a href="#hero" class="nav-logo">
-        <img src="assets/images/logo.png" alt="Sativa Club Privat" class="nav-logo-img">
+        <div class="logo-pill">
+          <img src="assets/images/logo.png" alt="Sativa Club Privat" class="nav-logo-img">
+        </div>
       </a>
       <nav class="nav-links">
         <a href="#about">About</a>
+        <a href="#amenities">Our Space</a>
+        <a href="#events">Events</a>
         <a href="#gallery">Gallery</a>
-        <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
-        <a href="#contact" class="nav-cta">Become a Member</a>
+        <a href="https://osocios.club/sativa/public" target="_blank" rel="noopener" class="nav-cta">Member Login</a>
       </nav>
       <button id="menu-btn" aria-label="Menu">
         <span></span><span></span><span></span>
@@ -33,10 +36,11 @@
     </div>
     <div id="mobile-menu">
       <a href="#about">About</a>
+      <a href="#amenities">Our Space</a>
+      <a href="#events">Events</a>
       <a href="#gallery">Gallery</a>
-      <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
-      <a href="#contact" class="nav-cta">Become a Member</a>
+      <a href="https://osocios.club/sativa/public" target="_blank" rel="noopener" class="nav-cta">Member Login</a>
     </div>
   </header>
 
@@ -44,136 +48,254 @@
   <section id="hero">
     <div class="hero-bg" style="background-image:url('assets/images/hero-bg.jpg')"></div>
     <div class="hero-overlay"></div>
+    <!-- Decorative round lines -->
+    <div class="hero-ring hero-ring--1"></div>
+    <div class="hero-ring hero-ring--2"></div>
+    <div class="hero-ring hero-ring--3"></div>
     <div class="hero-content reveal">
-      <p class="hero-eyebrow">Reus · Tarragona · Est. 2023</p>
-      <h1 class="hero-title">Experience<br><em>the Exclusive</em></h1>
-      <p class="hero-sub">Discover an exclusive members-only club offering a sophisticated and stylish atmosphere for discerning individuals.</p>
+      <div class="hero-tag">
+        <span class="hero-tag-dot"></span>
+        Reus · Tarragona · Club Privat
+      </div>
+      <h1 class="hero-title">A Place<br><em>for Our People</em></h1>
+      <p class="hero-sub">An exclusive private social club for locals and residents — with billiard, PlayStation, table games and much more. Not for tourists. Just our community.</p>
+      <div class="hero-pills">
+        <span>Locals Only</span>
+        <span>Medical Cards</span>
+        <span>18+</span>
+        <span>Members Only</span>
+      </div>
       <div class="hero-actions">
-        <a href="#contact" class="btn btn-primary">Become a Member</a>
-        <a href="#about"   class="btn btn-ghost">Discover More</a>
+        <a href="#contact" class="btn btn-teal">Become a Member</a>
+        <a href="#amenities" class="btn btn-ghost">See Our Space</a>
       </div>
     </div>
-    <div class="hero-scroll-hint">
-      <span></span>
-    </div>
+    <div class="hero-scroll-hint"><span></span></div>
   </section>
 
   <!-- ══════════════ ABOUT ══════════════ -->
-  <section id="about" class="section section--light">
+  <section id="about" class="section section--mid">
     <div class="container two-col">
       <div class="about-text reveal">
-        <p class="eyebrow">About Us</p>
-        <h2>A Refined Space<br>for Our Members</h2>
-        <p class="body-text">Discover an exclusive members-only club in Reus, Tarragona, offering a sophisticated and stylish atmosphere. Experience a refined environment designed for discerning individuals seeking a unique social experience.</p>
-        <ul class="about-details">
-          <li>
+        <p class="eyebrow">Who We Are</p>
+        <h2>Built for<br>the Community</h2>
+        <p class="body-text">Sativa Club Privat is a members-only social space in the heart of Reus. We are not a tourist attraction — we are a local gathering place for residents, people with medical needs, and their friends.</p>
+        <p class="body-text" style="margin-top:1rem">Our doors are open to those who call this city home. Come as you are. Stay as long as you like.</p>
+        <div class="who-tags">
+          <div class="who-tag">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
-            <span>Carrer Salvador Dalí, 8, 43205 Reus, Tarragona</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            <span>Open daily 13:30 – 21:00</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
-            <a href="mailto:info@sativareusweed.com">info@sativareusweed.com</a>
-          </li>
-        </ul>
-        <a href="#contact" class="btn btn-primary">Get your Membership</a>
+            <span>Local Residents &amp; NIE holders</span>
+          </div>
+          <div class="who-tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+            <span>Medical Card Holders</span>
+          </div>
+          <div class="who-tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/></svg>
+            <span>Members' Friends &amp; Family</span>
+          </div>
+          <div class="who-tag who-tag--no">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"/></svg>
+            <span>Not Open to Tourists</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-teal" style="margin-top:2.2rem">Get your Membership</a>
       </div>
       <div class="about-image reveal reveal--right">
         <div class="about-img-frame">
-          <img src="assets/images/about-bg.jpg" alt="Inside Sativa Cannabis Club">
+          <img src="assets/images/about-bg.jpg" alt="Inside Sativa Club Privat">
           <div class="about-img-badge">
             <span class="badge-num">18+</span>
             <span class="badge-label">Members Only</span>
           </div>
+          <!-- decorative arc -->
+          <div class="about-arc"></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ══════════════ FEATURES ══════════════ -->
-  <section id="features" class="section section--green">
+  <!-- ══════════════ AMENITIES ══════════════ -->
+  <section id="amenities" class="section section--dark">
     <div class="container">
       <div class="section-header reveal">
-        <p class="eyebrow eyebrow--light">Why Choose Us</p>
-        <h2 class="h2--light">The Sativa Experience</h2>
+        <p class="eyebrow">Our Space</p>
+        <h2>What's Inside</h2>
+        <p class="section-sub">More than just a club — a full entertainment space crafted for relaxation and good times with your people.</p>
       </div>
-      <div class="features-grid">
-        <article class="feature-card reveal">
-          <div class="feature-img">
-            <img src="assets/images/feature-1.jpg" alt="Calm atmosphere">
+      <div class="amenities-grid">
+
+        <div class="amenity-card reveal">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+              <circle cx="24" cy="24" r="18"/>
+              <circle cx="24" cy="24" r="7"/>
+              <circle cx="24" cy="24" r="2.5" fill="currentColor"/>
+              <line x1="6" y1="24" x2="42" y2="24" stroke-width="0.8" opacity="0.25"/>
+              <line x1="24" y1="6" x2="24" y2="42" stroke-width="0.8" opacity="0.25"/>
+              <circle cx="15" cy="15" r="2.5"/>
+              <circle cx="33" cy="15" r="2.5"/>
+            </svg>
           </div>
-          <div class="feature-body">
-            <h3>Calm Atmosphere</h3>
-            <p>A tranquil, carefully designed space where every detail is crafted to make you feel at ease and comfortable.</p>
+          <h3>Billiard Table</h3>
+          <p>Professional full-size billiard table. Bring your cue or borrow ours — tournaments every week.</p>
+        </div>
+
+        <div class="amenity-card reveal">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+              <rect x="7" y="17" width="34" height="20" rx="10"/>
+              <path d="M15 27v-5m-2.5 2.5h5" stroke-linecap="round"/>
+              <circle cx="33" cy="24" r="1.8" fill="currentColor"/>
+              <circle cx="29.5" cy="27.5" r="1.8" fill="currentColor"/>
+              <circle cx="36.5" cy="27.5" r="1.8" fill="currentColor"/>
+              <circle cx="33" cy="31" r="1.8" fill="currentColor"/>
+              <path d="M22 18v-5a2 2 0 114 0v5" stroke-linecap="round"/>
+            </svg>
           </div>
-        </article>
-        <article class="feature-card reveal">
-          <div class="feature-img">
-            <img src="assets/images/feature-2.jpg" alt="Quality service">
+          <h3>PlayStation</h3>
+          <p>Latest console with a full game library. Solo sessions or multiplayer battles — your call.</p>
+        </div>
+
+        <div class="amenity-card reveal">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+              <rect x="9" y="9" width="30" height="30" rx="5"/>
+              <circle cx="17.5" cy="17.5" r="2.2" fill="currentColor"/>
+              <circle cx="24" cy="24" r="2.2" fill="currentColor"/>
+              <circle cx="30.5" cy="30.5" r="2.2" fill="currentColor"/>
+              <circle cx="30.5" cy="17.5" r="2.2" fill="currentColor"/>
+              <circle cx="17.5" cy="30.5" r="2.2" fill="currentColor"/>
+            </svg>
           </div>
-          <div class="feature-body">
-            <h3>Excellent Service</h3>
-            <p>Our knowledgeable staff are here to guide you, offering professional advice and a genuinely warm welcome.</p>
+          <h3>Table Games</h3>
+          <p>Board games, cards, chess and more. Perfect for groups, evenings and friendly competition.</p>
+        </div>
+
+        <div class="amenity-card reveal">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+              <rect x="4" y="9" width="40" height="24" rx="3"/>
+              <path d="M18 37h12M24 33v4" stroke-linecap="round"/>
+              <path d="M13 21l5 3.5-5 3.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M22 27.5h8" stroke-linecap="round"/>
+            </svg>
           </div>
-        </article>
-        <article class="feature-card reveal">
-          <div class="feature-img">
-            <img src="assets/images/feature-3.jpg" alt="Amazing experience">
+          <h3>Lounge Screens</h3>
+          <p>Big screens for sports, movies and gaming nights. Great sound, great atmosphere.</p>
+        </div>
+
+        <div class="amenity-card reveal">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+              <circle cx="24" cy="24" r="17"/>
+              <circle cx="24" cy="24" r="8"/>
+              <circle cx="24" cy="24" r="3" fill="currentColor"/>
+              <path d="M34 12a17 17 0 010 24M14 12a17 17 0 000 24" stroke-linecap="round"/>
+            </svg>
           </div>
-          <div class="feature-body">
-            <h3>Premium Quality</h3>
-            <p>We carefully select only the finest products for our members, ensuring every visit is truly memorable.</p>
+          <h3>Music &amp; Vibes</h3>
+          <p>Quality sound system with a curated playlist. The right energy for every moment.</p>
+        </div>
+
+        <div class="amenity-card reveal">
+          <div class="amenity-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M24 40V22" stroke-linecap="round"/>
+              <path d="M24 22C24 22 13 20 9 11c0 0 11 0 15 11z"/>
+              <path d="M24 22C24 22 35 20 39 11c0 0-11 0-15 11z"/>
+              <path d="M24 31C24 31 15 27 13 18c0 0 9 3 11 13z"/>
+              <path d="M24 31C24 31 33 27 35 18c0 0-9 3-11 13z"/>
+            </svg>
           </div>
-        </article>
+          <h3>Premium Selection</h3>
+          <p>Carefully curated products for our members. Every visit — something exceptional.</p>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <!-- ══════════════ MEMBERSHIP BANNER ══════════════ -->
-  <section id="membership" class="section section--light membership-banner">
+  <!-- ══════════════ EVENTS (members locked) ══════════════ -->
+  <section id="events" class="section section--mid">
     <div class="container">
-      <div class="membership-inner reveal">
-        <div class="membership-text">
-          <p class="eyebrow">Membership</p>
-          <h2>Start Your Journey</h2>
-          <p class="body-text">Begin your journey into an exclusive social experience. Membership is open to qualifying individuals — inquire easily through our convenient form.</p>
-          <p class="membership-req">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
-            Requires: Spanish ID · NIE · or Medical Prescription
-          </p>
+      <div class="section-header reveal">
+        <p class="eyebrow">Events &amp; Activities</p>
+        <h2>Always Something On</h2>
+        <p class="section-sub">Club events, tournaments and activities — exclusive to members. Log in to see the full schedule and sign up.</p>
+      </div>
+      <div class="events-grid">
+        <div class="event-card reveal">
+          <div class="event-lock-overlay">
+            <div class="event-lock-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
+            </div>
+            <span>Members Only</span>
+          </div>
+          <div class="event-blur-inner">
+            <span class="event-cat">Tournament</span>
+            <h3>Billiard Championship</h3>
+            <p class="event-date">Every Thursday</p>
+          </div>
         </div>
-        <a href="#contact" class="btn btn-primary btn--xl">Get your Membership — Free</a>
+        <div class="event-card reveal">
+          <div class="event-lock-overlay">
+            <div class="event-lock-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
+            </div>
+            <span>Members Only</span>
+          </div>
+          <div class="event-blur-inner">
+            <span class="event-cat">Gaming Night</span>
+            <h3>PlayStation Sessions</h3>
+            <p class="event-date">Weekly</p>
+          </div>
+        </div>
+        <div class="event-card reveal">
+          <div class="event-lock-overlay">
+            <div class="event-lock-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
+            </div>
+            <span>Members Only</span>
+          </div>
+          <div class="event-blur-inner">
+            <span class="event-cat">Club Night</span>
+            <h3>Member Gathering</h3>
+            <p class="event-date">Monthly</p>
+          </div>
+        </div>
+      </div>
+      <div class="events-login reveal">
+        <p>Already a member? See all events on your dashboard.</p>
+        <a href="https://osocios.club/sativa/public" target="_blank" rel="noopener" class="btn btn-teal">Member Login →</a>
       </div>
     </div>
   </section>
 
   <!-- ══════════════ GALLERY ══════════════ -->
-  <section id="gallery" class="section section--off-white">
+  <section id="gallery" class="section section--dark">
     <div class="container">
       <div class="section-header reveal">
         <p class="eyebrow">Gallery</p>
-        <h2>View Our Space</h2>
+        <h2>Our Space in Photos</h2>
       </div>
       <div class="gallery-grid reveal" id="gallery-grid">
-        <img src="assets/images/gallery-01.jpg" class="gallery-item g-tall"   alt="Sativa Club">
-        <img src="assets/images/gallery-02.jpg" class="gallery-item"          alt="Sativa Club">
-        <img src="assets/images/gallery-03.jpg" class="gallery-item"          alt="Sativa Club">
-        <img src="assets/images/gallery-04.jpg" class="gallery-item g-wide"   alt="Sativa Club">
-        <img src="assets/images/gallery-05.jpg" class="gallery-item"          alt="Sativa Club">
-        <img src="assets/images/gallery-06.jpg" class="gallery-item g-tall"   alt="Sativa Club">
-        <img src="assets/images/gallery-07.jpg" class="gallery-item"          alt="Sativa Club">
-        <img src="assets/images/gallery-08.jpg" class="gallery-item"          alt="Sativa Club">
-        <img src="assets/images/gallery-09.jpg" class="gallery-item g-wide"   alt="Sativa Club">
-        <img src="assets/images/gallery-10.jpg" class="gallery-item"          alt="Sativa Club">
+        <img src="assets/images/gallery-01.jpg" class="gallery-item g-tall"  alt="Sativa Club">
+        <img src="assets/images/gallery-02.jpg" class="gallery-item"         alt="Sativa Club">
+        <img src="assets/images/gallery-03.jpg" class="gallery-item"         alt="Sativa Club">
+        <img src="assets/images/gallery-04.jpg" class="gallery-item g-wide"  alt="Sativa Club">
+        <img src="assets/images/gallery-05.jpg" class="gallery-item"         alt="Sativa Club">
+        <img src="assets/images/gallery-06.jpg" class="gallery-item g-tall"  alt="Sativa Club">
+        <img src="assets/images/gallery-07.jpg" class="gallery-item"         alt="Sativa Club">
+        <img src="assets/images/gallery-08.jpg" class="gallery-item"         alt="Sativa Club">
+        <img src="assets/images/gallery-09.jpg" class="gallery-item g-wide"  alt="Sativa Club">
+        <img src="assets/images/gallery-10.jpg" class="gallery-item"         alt="Sativa Club">
       </div>
     </div>
   </section>
 
   <!-- ══════════════ REVIEWS ══════════════ -->
-  <section id="reviews" class="section section--light">
+  <section id="reviews" class="section section--mid">
     <div class="container">
       <div class="section-header reveal">
         <p class="eyebrow">Testimonials</p>
@@ -181,51 +303,58 @@
       </div>
       <div class="reviews-grid">
         <blockquote class="review-card reveal">
+          <div class="review-quote">"</div>
           <div class="review-stars">★★★★★</div>
-          <p>"A genuinely calm and beautiful atmosphere. The kind of place you look forward to returning to."</p>
+          <p>Finally a place in Reus where you can actually relax and feel at home. The billiard table is great, and the atmosphere is unmatched.</p>
+          <footer><cite>— Club Member, Reus</cite></footer>
+        </blockquote>
+        <blockquote class="review-card reveal">
+          <div class="review-quote">"</div>
+          <div class="review-stars">★★★★★</div>
+          <p>The staff are amazing — you feel welcome from day one. PlayStation nights are the best. Come early, it fills up fast.</p>
           <footer><cite>— Club Member</cite></footer>
         </blockquote>
         <blockquote class="review-card reveal">
+          <div class="review-quote">"</div>
           <div class="review-stars">★★★★★</div>
-          <p>"The service here is outstanding. Staff are knowledgeable, friendly, and always welcoming."</p>
-          <footer><cite>— Club Member</cite></footer>
-        </blockquote>
-        <blockquote class="review-card reveal">
-          <div class="review-stars">★★★★★</div>
-          <p>"An amazing experience from start to finish. Nothing else in Reus comes close to this level of quality."</p>
-          <footer><cite>— Club Member</cite></footer>
+          <p>As a local this is exactly what our city was missing. A calm, quality space that genuinely cares about its community.</p>
+          <footer><cite>— Club Member, Tarragona</cite></footer>
         </blockquote>
       </div>
     </div>
   </section>
 
   <!-- ══════════════ FAQ ══════════════ -->
-  <section id="faq" class="section section--off-white">
-    <div class="container faq-wrap">
+  <section id="faq" class="section section--dark">
+    <div class="container">
       <div class="section-header reveal">
         <p class="eyebrow">FAQ</p>
         <h2>Common Questions</h2>
       </div>
       <div class="faq-list reveal">
         <details class="faq-item">
-          <summary>How do I become a member?<span class="faq-plus">+</span></summary>
-          <p>Membership applications are processed online through our website. You will need a local Spanish ID, a NIE (Número de Identificación de Extranjero), or a valid medical prescription.</p>
+          <summary>Who can become a member?<span class="faq-plus">+</span></summary>
+          <p>Membership is open to adults (18+) who are Spanish residents with a DNI, hold a valid NIE, or have a valid medical prescription. We are a local club — not open to tourists or short-term visitors without residency documentation. Friends and family of members may accompany them on visits.</p>
         </details>
         <details class="faq-item">
-          <summary>What are the membership fees?<span class="faq-plus">+</span></summary>
-          <p>Full details are available at the club. Please contact us or visit to learn more about our membership structure.</p>
+          <summary>How do I join?<span class="faq-plus">+</span></summary>
+          <p>Use the membership application form below, or visit us directly at Carrer Salvador Dalí 8, Reus during opening hours. Bring your ID documentation and we will take care of the rest.</p>
         </details>
         <details class="faq-item">
-          <summary>What are the club's rules and regulations?<span class="faq-plus">+</span></summary>
-          <p>Our rules emphasise respect, responsible consumption, and full adherence to local laws. All members are expected to uphold the standards of our community.</p>
+          <summary>What are the opening hours?<span class="faq-plus">+</span></summary>
+          <p>We are open every day from 13:30 to 21:00. Hours may vary on public holidays — follow our social channels for updates.</p>
         </details>
         <details class="faq-item">
-          <summary>What are the club's opening hours?<span class="faq-plus">+</span></summary>
-          <p>The club is open daily from 13:30 to 21:00. Please note that hours may vary on certain public holidays.</p>
+          <summary>Is there a membership fee?<span class="faq-plus">+</span></summary>
+          <p>Applying for membership is free. Details about the club structure are shared when you visit or contact us directly. Come and talk to us.</p>
         </details>
         <details class="faq-item">
-          <summary>Who is eligible to join?<span class="faq-plus">+</span></summary>
-          <p>Membership is open to adults (18+) who are Spanish residents, hold a valid NIE, or have a medical prescription. Visitors without these documents are unable to join.</p>
+          <summary>Can tourists or visitors join?<span class="faq-plus">+</span></summary>
+          <p>No. Sativa Club Privat exists to serve local residents and people with medical needs — not as a tourist attraction. This is a deliberate choice that makes our community stronger.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What activities happen at the club?<span class="faq-plus">+</span></summary>
+          <p>We regularly host billiard tournaments, PlayStation gaming nights, board game sessions and member gatherings. Full event details and sign-ups are visible to members after logging in at osocios.club.</p>
         </details>
       </div>
     </div>
@@ -234,61 +363,117 @@
   <!-- ══════════════ OSOCIOS BANNER ══════════════ -->
   <section id="osocios-banner" class="osocios-section">
     <a href="https://osocios.club/sativa/public" target="_blank" rel="noopener" class="osocios-link">
-      <img src="assets/images/osocios-banner.png" alt="osocios.club — Only for Members. Join the Club. Unlock Exclusive Access." class="osocios-img">
+      <img src="assets/images/osocios-banner.png" alt="osocios.club — Members Platform" class="osocios-img">
       <div class="osocios-overlay">
-        <span class="osocios-cta">JOIN THE CLUB →</span>
+        <span class="osocios-cta">MEMBER LOGIN →</span>
       </div>
     </a>
   </section>
 
   <!-- ══════════════ CONTACT ══════════════ -->
-  <section id="contact" class="section section--light">
-    <div class="container two-col two-col--contact">
-      <div class="contact-info reveal">
-        <p class="eyebrow">Contact Us</p>
-        <h2>Get in Touch</h2>
-        <p class="body-text">For any questions or to begin your membership application, reach out to us directly or use the form.</p>
-        <div class="contact-details">
-          <div class="contact-row">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
-            <div>
-              <strong>Address</strong>
-              <span>Carrer Salvador Dalí, 8<br>43205 Reus, Tarragona</span>
+  <section id="contact" class="section section--mid">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">Contact &amp; Find Us</p>
+        <h2>Come Visit Us</h2>
+      </div>
+
+      <!-- Map + Info row -->
+      <div class="contact-top">
+        <div class="contact-info reveal">
+          <div class="contact-details">
+            <div class="contact-row">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+              </div>
+              <div>
+                <strong>Address</strong>
+                <span>Carrer Salvador Dalí, 8<br>43205 Reus, Tarragona</span>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:info@sativareusweed.com">info@sativareusweed.com</a>
+              </div>
             </div>
           </div>
-          <div class="contact-row">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
-            <div>
-              <strong>Email</strong>
-              <a href="mailto:info@sativareusweed.com">info@sativareusweed.com</a>
+
+          <!-- Hours Block -->
+          <div class="hours-block">
+            <div class="hours-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <h3>Opening Hours</h3>
             </div>
+            <div class="hours-table">
+              <div class="hours-row">
+                <span class="hours-day">Monday – Friday</span>
+                <span class="hours-time">13:30 – 21:00</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-day">Saturday</span>
+                <span class="hours-time">13:30 – 21:00</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-day">Sunday</span>
+                <span class="hours-time">13:30 – 21:00</span>
+              </div>
+            </div>
+            <p class="hours-note">Hours may vary on public holidays.</p>
           </div>
-          <div class="contact-row">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            <div>
-              <strong>Hours</strong>
-              <span>Daily 13:30 – 21:00</span>
-            </div>
+        </div>
+
+        <div class="contact-map reveal reveal--right">
+          <div class="map-frame">
+            <iframe
+              src="https://maps.google.com/maps?q=Carrer+Salvador+Dal%C3%AD+8+Reus+Tarragona+Spain&output=embed"
+              width="100%" height="100%"
+              style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Sativa Club Privat — Carrer Salvador Dalí 8, Reus">
+            </iframe>
           </div>
         </div>
       </div>
 
-      <form class="contact-form reveal reveal--right" id="contact-form">
-        <div class="form-row">
-          <label for="name">Your Name</label>
-          <input type="text" id="name" name="name" placeholder="Full name" required>
-        </div>
-        <div class="form-row">
-          <label for="email">Email Address</label>
-          <input type="email" id="email" name="email" placeholder="email@example.com" required>
-        </div>
-        <div class="form-row">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="4" placeholder="Tell us about yourself or ask a question…"></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary btn--full">Send Message</button>
-        <p class="form-note">Or email us directly at <a href="mailto:info@sativareusweed.com">info@sativareusweed.com</a></p>
-      </form>
+      <!-- Membership Form -->
+      <div class="form-section reveal" id="contact-form-wrap">
+        <form class="contact-form" id="contact-form">
+          <div class="form-intro">
+            <p class="eyebrow">Membership Application</p>
+            <h3>Apply for Membership</h3>
+            <p class="body-text">Locals, NIE holders and medical card holders welcome. We reply within 24 hours.</p>
+          </div>
+          <div class="form-grid">
+            <div class="form-row">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Full name" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="email@example.com" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="id-type">Document Type</label>
+            <select id="id-type" name="id-type">
+              <option value="">Select your document type…</option>
+              <option value="dni">Spanish DNI</option>
+              <option value="nie">NIE</option>
+              <option value="medical">Medical Prescription</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Message (Optional)</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us a bit about yourself or ask a question…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-teal btn--full">Send Application</button>
+          <p class="form-note">Or email us: <a href="mailto:info@sativareusweed.com">info@sativareusweed.com</a></p>
+        </form>
+      </div>
     </div>
   </section>
 
@@ -300,18 +485,26 @@
       </div>
       <nav class="footer-nav">
         <a href="#about">About</a>
+        <a href="#amenities">Our Space</a>
+        <a href="#events">Events</a>
         <a href="#gallery">Gallery</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
+      <div class="footer-divider"></div>
       <div class="footer-legal">
-        <p>© 2025 Sativa Cannabis Club Reus. Private Social Club. All rights reserved.</p>
-        <p><a href="mailto:info@sativareusweed.com">info@sativareusweed.com</a> · <a href="#">Privacy Policy</a> · <a href="#">Terms &amp; Conditions</a></p>
+        <p>© 2025 Sativa Club Privat, Reus, Tarragona. Private Social Club. Members Only. 18+</p>
+        <p>Open exclusively to local residents, NIE holders and persons with medical needs. Not a tourist venue.</p>
+        <p style="margin-top:0.6rem; opacity:0.5">
+          <a href="mailto:info@sativareusweed.com">info@sativareusweed.com</a>
+          &nbsp;·&nbsp;<a href="#">Privacy Policy</a>
+          &nbsp;·&nbsp;<a href="#">Terms &amp; Conditions</a>
+        </p>
       </div>
     </div>
   </footer>
 
-  <!-- Lightbox -->
+  <!-- ══════════════ LIGHTBOX ══════════════ -->
   <div id="lightbox" class="lb-hidden">
     <button id="lb-prev">&#8592;</button>
     <img id="lb-img" src="" alt="">

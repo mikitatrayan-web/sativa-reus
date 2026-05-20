@@ -46,7 +46,7 @@ const staggerIo = new IntersectionObserver(entries => {
   });
 }, { threshold: 0.08 });
 
-document.querySelectorAll('.features-grid, .reviews-grid').forEach(el => {
+document.querySelectorAll('.amenities-grid, .events-grid, .reviews-grid').forEach(el => {
   [...el.children].forEach(c => c.classList.add('reveal'));
   staggerIo.observe(el);
 });
@@ -79,8 +79,8 @@ document.addEventListener('keydown', e => {
 document.getElementById('contact-form')?.addEventListener('submit', e => {
   e.preventDefault();
   const btn = e.target.querySelector('[type=submit]');
-  btn.textContent = 'Message sent ✓';
-  btn.style.background = '#2e5018';
+  btn.textContent = 'Application Sent ✓';
+  btn.style.background = '#1d8a75';
   btn.disabled = true;
   e.target.reset();
 });
